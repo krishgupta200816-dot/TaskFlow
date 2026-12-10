@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "title": "python learning",
+        "status": "Pending",
+        "priority": "High",
+        "due date": "16-12-2026"
+    },
+    {
+        "id": 2,
+        "title": "snucerigei",
+        "status": "Pending",
+        "priority": "Low",
+        "due date": null
+    }
+]
